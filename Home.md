@@ -13,16 +13,16 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/dongkyu-park">
-        <img src="https://avatars.githubusercontent.com/u/81552729?v=4" width="100px;" alt="Heyho"/><br />
-        <sub><b>Heyho</b><br></sub>
+      <a href="https://github.com/Han-Seung-Chan">
+        <img src="https://avatars.githubusercontent.com/u/93566353?v=4" width="100px;" alt="Khan"/><br />
+        <sub><b>Khan</b><br></sub>
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/suuzin">
-        <img src="https://avatars.githubusercontent.com/u/93182666?v=4" width="100px;" alt="
-Jinnie"/><br />
-        <sub><b>Jinnie</b><br></sub>
+      <a href="https://github.com/leejohy-0223">
+        <img src="https://avatars.githubusercontent.com/u/62360009?v=4" width="100px;" alt="
+Lucid"/><br />
+        <sub><b>Lucid</b><br></sub>
       </a>
     </td>
   </tr>
