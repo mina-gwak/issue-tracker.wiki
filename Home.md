@@ -2,7 +2,7 @@
   - 개요 : issue-tracker
   - 기간 : 2022.6.13 ~ 2022.7.1
 
-## 🧑🏻‍💻👩🏼‍💻 `Team-24` 멤버(3)
+## 🧑🏻‍💻👩🏼‍💻 `Team-19` 멤버(3)
 
 <table>
   <tr>
@@ -34,12 +34,12 @@ Jinnie"/><br />
 2. 6시 퇴근시간 지키기.
 3. 회의는 필요할때 유연하게 진행
 4. 오후 5:30 에 모여서 각 팀 별 진행사항 파악, 공유시간 가지기.
+5. 급한 일은 슬랙 단톡방
 <br />
 
 #### 📚 `Git Branch 전략`
-1. **main**(기준) 역할은 `team-24` 브랜치이다.
-2. **main** 에서 개발할 브랜치인 `develop` 을 생성한다. 
-    - PR 용으로 사용하는 FE, BE develop 브랜치가 있다
+1. **main**(기준) 역할은 `team-19` 브랜치이다.
+2. **main** 에서 개발할 브랜치인 `FE, BE develop` 을 생성한다. 
     - 개발자들은 이 브랜치를 베이스로 개발한다
     - 예) BE 는 `develop-BE` 를 베이스로 기능개발 브랜치를 딴다.
 
@@ -50,14 +50,13 @@ Jinnie"/><br />
 5. PR을 보낸 후 `upstream` 브랜치에서 `develop-FE`, `develop-BE` 브랜치로 각각 리베이스한다.
 ```text
 main
- ㄴ develop
-     ㄴ develop-BE
-         ㄴ feature-1
-         ㄴ feature-2
+  ㄴ develop-BE
+      ㄴ feature-1
+      ㄴ feature-2
 
-     ㄴ develop-FE
-         ㄴ feature-1
-         ㄴ feature-2
+  ㄴ develop-FE
+      ㄴ feature-1
+      ㄴ feature-2
 ```
 <br/>
 
@@ -81,10 +80,10 @@ design | 디자인 (스토리 보드) 작업
 - 세부 내용2
     - 세부 내용 2-1
 ```   
-예시) feat: 기능 추가 (CODESQUAD-AIRBNB/airbnb#1)
+예시) feat: 기능 추가 (CODESQUAD-ISSUE-TRACKER/issue-tracker#1)
 예시 : 이슈번호가 1번일 경우
 
-`feat: Test Commit (CODESQUAD-AIRBNB/airbnb#1)`
+`feat: Test Commit (CODESQUAD-ISSUE-TRACKER/issue-tracker#1)`
 
 참고링크 : [Link PR to issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
 
