@@ -80,7 +80,7 @@ design | 디자인 (스토리 보드) 작업
 - 세부 내용2
     - 세부 내용 2-1
 ```   
-예시) feat: 기능 추가 (CODESQUAD-ISSUE-TRACKER/issue-tracker#1)
+예시) feat: 기능 추가 (mina-gwak/issue-tracker#1)
 예시 : 이슈번호가 1번일 경우
 
 `feat: Test Commit (CODESQUAD-ISSUE-TRACKER/issue-tracker#1)`
